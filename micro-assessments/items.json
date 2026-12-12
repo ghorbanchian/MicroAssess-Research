@@ -1,0 +1,1722 @@
+[
+ {
+  "baseKey": "CC4-1",
+  "criterion": "CC",
+  "atomic_question": "Are ideas not arranged coherently?",
+  "band": 4,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "no"
+  ],
+  "notScoredAnswers": [
+   "yes"
+  ]
+ },
+ {
+  "baseKey": "CC4-2",
+  "criterion": "CC",
+  "atomic_question": "Is there no clear progression from start to finish?",
+  "band": 4,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC4-3",
+  "criterion": "CC",
+  "atomic_question": "Are basic cohesive devices sometimes inaccurate?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC4-4",
+  "criterion": "CC",
+  "atomic_question": "Are cohesive devices repetitive?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC4-5",
+  "criterion": "CC",
+  "atomic_question": "Is paragraphing absent or confusing?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "ok"
+  ],
+  "notScoredAnswers": [
+   "absent",
+   "confusing"
+  ]
+ },
+ {
+  "baseKey": "GRA4-1",
+  "criterion": "GRA",
+  "atomic_question": "Is grammatical range very limited?",
+  "band": 4,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA4-2",
+  "criterion": "GRA",
+  "atomic_question": "Is subordination rare?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA4-3",
+  "criterion": "GRA",
+  "atomic_question": "Do grammar errors predominate overall?",
+  "band": 4,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA4-4",
+  "criterion": "GRA",
+  "atomic_question": "Is punctuation often faulty?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA4-5",
+  "criterion": "GRA",
+  "atomic_question": "Are there some accurate structures despite many errors?",
+  "band": 4,
+  "weight": 1,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR4-1",
+  "criterion": "LR",
+  "atomic_question": "Is vocabulary only basic overall?",
+  "band": 4,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "LR4-2",
+  "criterion": "LR",
+  "atomic_question": "Is vocabulary repetitive?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR4-3",
+  "criterion": "LR",
+  "atomic_question": "Is vocabulary sometimes inappropriate for the task (meaning/register)?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR4-4",
+  "criterion": "LR",
+  "atomic_question": "Are spelling/word-formation issues frequent enough to show limited control?",
+  "band": 4,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR4-5",
+  "criterion": "LR",
+  "atomic_question": "Do lexical errors cause strain for the reader?",
+  "band": 4,
+  "weight": 3,
+  "scoredAnswers": [
+   "none",
+   "some"
+  ],
+  "notScoredAnswers": [
+   "strain"
+  ]
+ },
+ {
+  "baseKey": "TR4-1",
+  "criterion": "TR",
+  "atomic_question": "Is the response minimal/tangential to the task?",
+  "band": 4,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR4-2",
+  "criterion": "TR",
+  "atomic_question": "Is a position present but unclear?",
+  "band": 4,
+  "weight": 3,
+  "scoredAnswers": [
+   "clear"
+  ],
+  "notScoredAnswers": [
+   "none",
+   "unclear"
+  ]
+ },
+ {
+  "baseKey": "TR4-3",
+  "criterion": "TR",
+  "atomic_question": "Are main ideas difficult to identify?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR4-4",
+  "criterion": "TR",
+  "atomic_question": "Are main ideas repetitive?",
+  "band": 4,
+  "weight": 1,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR4-5",
+  "criterion": "TR",
+  "atomic_question": "Are main ideas often irrelevant to the task?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR4-6",
+  "criterion": "TR",
+  "atomic_question": "Are ideas not well supported (little explanation/example)?",
+  "band": 4,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC5-1",
+  "criterion": "CC",
+  "atomic_question": "Is there some organisation (ideas grouped, not totally random)?",
+  "band": 5,
+  "weight": 1,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "CC5-2",
+  "criterion": "CC",
+  "atomic_question": "Is there a lack of overall progression (weak start→end flow)?",
+  "band": 5,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC5-3",
+  "criterion": "CC",
+  "atomic_question": "Are cohesive devices inadequate (too few/insufficient guidance)?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC5-4",
+  "criterion": "CC",
+  "atomic_question": "Are cohesive devices sometimes inaccurate (wrong logical relation signaled)?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC5-5",
+  "criterion": "CC",
+  "atomic_question": "Are cohesive devices overused (distracting/mechanical)?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC5-6",
+  "criterion": "CC",
+  "atomic_question": "Is repetition caused by weak referencing/substitution?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC5-7",
+  "criterion": "CC",
+  "atomic_question": "Is paragraphing absent (single block)?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC5-8",
+  "criterion": "CC",
+  "atomic_question": "Is paragraphing present but inadequate (weak/incorrect breaks)?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA5-1",
+  "criterion": "GRA",
+  "atomic_question": "Is the range of grammatical structures limited?",
+  "band": 5,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA5-2",
+  "criterion": "GRA",
+  "atomic_question": "Are complex sentences attempted?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA5-3",
+  "criterion": "GRA",
+  "atomic_question": "Are complex sentences generally less accurate than simple ones?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA5-4",
+  "criterion": "GRA",
+  "atomic_question": "Are grammatical errors frequent?",
+  "band": 5,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA5-5",
+  "criterion": "GRA",
+  "atomic_question": "Is punctuation often faulty?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA5-6",
+  "criterion": "GRA",
+  "atomic_question": "Do grammar/punctuation errors cause difficulty for the reader?",
+  "band": 5,
+  "weight": 3,
+  "scoredAnswers": [
+   "none"
+  ],
+  "notScoredAnswers": [
+   "some"
+  ]
+ },
+ {
+  "baseKey": "LR5-1",
+  "criterion": "LR",
+  "atomic_question": "Is vocabulary range limited overall?",
+  "band": 5,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR5-2",
+  "criterion": "LR",
+  "atomic_question": "Despite being limited, is vocabulary minimally adequate for the task?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR5-3",
+  "criterion": "LR",
+  "atomic_question": "Are spelling/word-formation errors noticeable?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR5-4",
+  "criterion": "LR",
+  "atomic_question": "Do lexical errors cause some difficulty for the reader?",
+  "band": 5,
+  "weight": 3,
+  "scoredAnswers": [
+   "none"
+  ],
+  "notScoredAnswers": [
+   "some"
+  ]
+ },
+ {
+  "baseKey": "TR5-1",
+  "criterion": "TR",
+  "atomic_question": "Does the response address the task only partially?",
+  "band": 5,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR5-2",
+  "criterion": "TR",
+  "atomic_question": "Is the format inappropriate in places (not consistently essay-like / wrong response form)?",
+  "band": 5,
+  "weight": 1,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR5-3",
+  "criterion": "TR",
+  "atomic_question": "Is a position/opinion expressed?",
+  "band": 5,
+  "weight": 3,
+  "scoredAnswers": [
+   "yes"
+  ],
+  "notScoredAnswers": [
+   "none"
+  ]
+ },
+ {
+  "baseKey": "TR5-4",
+  "criterion": "TR",
+  "atomic_question": "Is the development of the position not always clear?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR5-5",
+  "criterion": "TR",
+  "atomic_question": "Is there no conclusion drawn?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR5-6",
+  "criterion": "TR",
+  "atomic_question": "Are main ideas limited (few distinct points)?",
+  "band": 5,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR5-7",
+  "criterion": "TR",
+  "atomic_question": "Are main ideas not sufficiently developed?",
+  "band": 5,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR5-8",
+  "criterion": "TR",
+  "atomic_question": "Is there irrelevant detail that distracts from the task?",
+  "band": 5,
+  "weight": 1,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC6-1",
+  "criterion": "CC",
+  "atomic_question": "Is there clear overall progression (start→end flow is coherent)?",
+  "band": 6,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "CC6-2",
+  "criterion": "CC",
+  "atomic_question": "Are cohesive devices generally effective?",
+  "band": 6,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "CC6-3",
+  "criterion": "CC",
+  "atomic_question": "Is cohesion sometimes faulty or mechanical?",
+  "band": 6,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC6-4",
+  "criterion": "CC",
+  "atomic_question": "Is referencing sometimes unclear/inappropriate?",
+  "band": 6,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC6-5",
+  "criterion": "CC",
+  "atomic_question": "Is paragraphing present but not always logical?",
+  "band": 6,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA6-1",
+  "criterion": "GRA",
+  "atomic_question": "Is there a mix of simple and complex sentence forms?",
+  "band": 6,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA6-2",
+  "criterion": "GRA",
+  "atomic_question": "Are there some grammar/punctuation errors?",
+  "band": 6,
+  "weight": 1,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA6-3",
+  "criterion": "GRA",
+  "atomic_question": "Do grammar/punctuation errors rarely reduce communication?",
+  "band": 6,
+  "weight": 3,
+  "scoredAnswers": [
+   "rarely"
+  ],
+  "notScoredAnswers": [
+   "sometimes",
+   "often"
+  ]
+ },
+ {
+  "baseKey": "LR6-1",
+  "criterion": "LR",
+  "atomic_question": "Is vocabulary range adequate for the task?",
+  "band": 6,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "LR6-2",
+  "criterion": "LR",
+  "atomic_question": "Are less common lexical items attempted?",
+  "band": 6,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "LR6-3",
+  "criterion": "LR",
+  "atomic_question": "Are there some inaccuracies when attempting less common vocabulary?",
+  "band": 6,
+  "weight": 1,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "LR6-4",
+  "criterion": "LR",
+  "atomic_question": "Are spelling/word-formation errors present but do not impede communication?",
+  "band": 6,
+  "weight": 3,
+  "scoredAnswers": [
+   "none",
+   "some_non_impeding"
+  ],
+  "notScoredAnswers": [
+   "impeding"
+  ]
+ },
+ {
+  "baseKey": "TR6-1",
+  "criterion": "TR",
+  "atomic_question": "Does the response address all parts of the task at least once?",
+  "band": 6,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR6-2",
+  "criterion": "TR",
+  "atomic_question": "Is coverage uneven across task parts (some weaker than others)?",
+  "band": 6,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR6-3",
+  "criterion": "TR",
+  "atomic_question": "Is the position relevant to the question?",
+  "band": 6,
+  "weight": 3,
+  "scoredAnswers": [
+   "relevant"
+  ],
+  "notScoredAnswers": [
+   "none",
+   "irrelevant"
+  ]
+ },
+ {
+  "baseKey": "TR6-4",
+  "criterion": "TR",
+  "atomic_question": "Does the conclusion become unclear (weak/uncertain restatement of position)?",
+  "band": 6,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR6-5",
+  "criterion": "TR",
+  "atomic_question": "Is the conclusion repetitive (repeats without adding closure)?",
+  "band": 6,
+  "weight": 1,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR6-6",
+  "criterion": "TR",
+  "atomic_question": "Are main ideas in the body generally relevant?",
+  "band": 6,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR6-7",
+  "criterion": "TR",
+  "atomic_question": "Is at least one main idea inadequately developed or unclear?",
+  "band": 6,
+  "weight": 2,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC7-1",
+  "criterion": "CC",
+  "atomic_question": "Is there clear progression throughout (not just overall)?",
+  "band": 7,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "CC7-2",
+  "criterion": "CC",
+  "atomic_question": "Is a range of cohesive devices used appropriately?",
+  "band": 7,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "CC7-3",
+  "criterion": "CC",
+  "atomic_question": "Is there some under-/over-use of cohesive devices (minor imbalance)?",
+  "band": 7,
+  "weight": 1,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC7-4",
+  "criterion": "CC",
+  "atomic_question": "Does each paragraph have a clear central topic?",
+  "band": 7,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA7-1",
+  "criterion": "GRA",
+  "atomic_question": "Is there a variety of complex structures?",
+  "band": 7,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA7-2",
+  "criterion": "GRA",
+  "atomic_question": "Are error-free sentences frequent?",
+  "band": 7,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA7-3",
+  "criterion": "GRA",
+  "atomic_question": "Is overall grammar/punctuation control good?",
+  "band": 7,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA7-4",
+  "criterion": "GRA",
+  "atomic_question": "Are errors present but only a few (not frequent)?",
+  "band": 7,
+  "weight": 2,
+  "scoredAnswers": [
+   "none",
+   "few",
+   "occasional"
+  ],
+  "notScoredAnswers": [
+   "frequent"
+  ]
+ },
+ {
+  "baseKey": "LR7-1",
+  "criterion": "LR",
+  "atomic_question": "Is vocabulary range sufficient to allow some flexibility and precision?",
+  "band": 7,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "LR7-2",
+  "criterion": "LR",
+  "atomic_question": "Are less common lexical items used with some awareness of style/collocation?",
+  "band": 7,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "LR7-3",
+  "criterion": "LR",
+  "atomic_question": "Are lexical errors (choice/spelling/formation) occasional (not frequent)?",
+  "band": 7,
+  "weight": 2,
+  "scoredAnswers": [
+   "none",
+   "rare",
+   "occasional"
+  ],
+  "notScoredAnswers": [
+   "frequent"
+  ]
+ },
+ {
+  "baseKey": "TR7-1",
+  "criterion": "TR",
+  "atomic_question": "Does the response address all parts of the task?",
+  "band": 7,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR7-2",
+  "criterion": "TR",
+  "atomic_question": "Is the position clear throughout the response (consistent and explicit)?",
+  "band": 7,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR7-3",
+  "criterion": "TR",
+  "atomic_question": "Are main ideas presented, extended, and supported (not just listed)?",
+  "band": 7,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR7-4",
+  "criterion": "TR",
+  "atomic_question": "Is there a tendency to overgeneralise (broad claims without nuance)?",
+  "band": 7,
+  "weight": 1,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR7-5",
+  "criterion": "TR",
+  "atomic_question": "Do supporting ideas sometimes lack focus (drift from main point)?",
+  "band": 7,
+  "weight": 1,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC8-1",
+  "criterion": "CC",
+  "atomic_question": "Are ideas sequenced logically (clear ordering of points)?",
+  "band": 8,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "CC8-2",
+  "criterion": "CC",
+  "atomic_question": "Is cohesion well managed overall (links + referencing work consistently)?",
+  "band": 8,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "CC8-3",
+  "criterion": "CC",
+  "atomic_question": "Is paragraphing sufficient and appropriate?",
+  "band": 8,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA8-1",
+  "criterion": "GRA",
+  "atomic_question": "Is there a wide range of sentence structures?",
+  "band": 8,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA8-2",
+  "criterion": "GRA",
+  "atomic_question": "Is the majority of sentences error-free?",
+  "band": 8,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA8-3",
+  "criterion": "GRA",
+  "atomic_question": "Are grammar/punctuation errors only very occasional?",
+  "band": 8,
+  "weight": 2,
+  "scoredAnswers": [
+   "none",
+   "very_occasional"
+  ],
+  "notScoredAnswers": [
+   "occasional",
+   "frequent"
+  ]
+ },
+ {
+  "baseKey": "LR8-1",
+  "criterion": "LR",
+  "atomic_question": "Is vocabulary wide range, used fluently/flexibly for precise meaning?",
+  "band": 8,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "LR8-2",
+  "criterion": "LR",
+  "atomic_question": "Are uncommon lexical items used skilfully, with at most occasional inaccuracies?",
+  "band": 8,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "LR8-3",
+  "criterion": "LR",
+  "atomic_question": "Are spelling/word-formation errors rare?",
+  "band": 8,
+  "weight": 2,
+  "scoredAnswers": [
+   "none",
+   "rare"
+  ],
+  "notScoredAnswers": [
+   "occasional",
+   "frequent"
+  ]
+ },
+ {
+  "baseKey": "TR8-1",
+  "criterion": "TR",
+  "atomic_question": "Are all task parts addressed with sufficient coverage (not just mentioned)?",
+  "band": 8,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR8-2",
+  "criterion": "TR",
+  "atomic_question": "Are ideas relevant, extended, and supported to a well-developed level?",
+  "band": 8,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR8-3",
+  "criterion": "TR",
+  "atomic_question": "Is supporting content consistently relevant (low/no off-topic detail)?",
+  "band": 8,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "CC9-1",
+  "criterion": "CC",
+  "atomic_question": "Does cohesion attract no attention (smooth, natural, no noticeable misuse/mechanical linking)?",
+  "band": 9,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "CC9-2",
+  "criterion": "CC",
+  "atomic_question": "Is paragraphing skilfully managed (breaks consistently support the argument)?",
+  "band": 9,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA9-1",
+  "criterion": "GRA",
+  "atomic_question": "Is there a wide structural range with full flexibility and accuracy?",
+  "band": 9,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "GRA9-2",
+  "criterion": "GRA",
+  "atomic_question": "Are grammar/punctuation errors only rare minor slips?",
+  "band": 9,
+  "weight": 3,
+  "scoredAnswers": [
+   "none",
+   "rare_slips"
+  ],
+  "notScoredAnswers": [
+   "very_occasional",
+   "occasional",
+   "frequent"
+  ]
+ },
+ {
+  "baseKey": "LR9-1",
+  "criterion": "LR",
+  "atomic_question": "Is lexical control very natural and sophisticated (not just \"wide\")?",
+  "band": 9,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "LR9-2",
+  "criterion": "LR",
+  "atomic_question": "Are lexical errors rare minor slips only?",
+  "band": 9,
+  "weight": 3,
+  "scoredAnswers": [
+   "none",
+   "rare_slips"
+  ],
+  "notScoredAnswers": [
+   "occasional",
+   "frequent"
+  ]
+ },
+ {
+  "baseKey": "TR9-1",
+  "criterion": "TR",
+  "atomic_question": "Are all task parts addressed fully (no part treated superficially)?",
+  "band": 9,
+  "weight": 3,
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR9-2",
+  "criterion": "TR",
+  "atomic_question": "Is the position fully developed (clear + consistent + well defended)?",
+  "band": 9,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR9-3",
+  "criterion": "TR",
+  "atomic_question": "Are ideas fully extended and well supported throughout the body?",
+  "band": 9,
+  "weight": 3,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR9-4",
+  "criterion": "TR",
+  "atomic_question": "Is support consistently relevant (near-zero off-topic content)?",
+  "band": 9,
+  "weight": 2,
+  "scoredAnswers": [
+   "Yes"
+  ],
+  "notScoredAnswers": [
+   "No"
+  ]
+ },
+ {
+  "baseKey": "TR3-1",
+  "criterion": "TR",
+  "atomic_question": "Does the response fail to address the task adequately?",
+  "band": 3,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR3-2",
+  "criterion": "TR",
+  "atomic_question": "Is there no clear position expressed?",
+  "band": 3,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC3-2",
+  "criterion": "CC",
+  "atomic_question": "Is the range of cohesive devices very limited, with weak or unclear logical links between ideas?",
+  "band": 3,
+  "scope": "paragraph",
+  "weight": 2,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR3-1",
+  "criterion": "LR",
+  "atomic_question": "Is the range of words and expressions very limited, with very limited control of word formation and spelling?",
+  "band": 3,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR3-2",
+  "criterion": "LR",
+  "atomic_question": "Do lexical, word-formation, or spelling errors severely distort the message?",
+  "band": 3,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "none",
+   "some"
+  ],
+  "notScoredAnswers": [
+   "severe"
+  ]
+ },
+ {
+  "baseKey": "GRA3-1",
+  "criterion": "GRA",
+  "atomic_question": "Do grammar and punctuation errors predominate and distort meaning?",
+  "band": 3,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "none",
+   "some"
+  ],
+  "notScoredAnswers": [
+   "distort"
+  ]
+ },
+ {
+  "baseKey": "TR2-1",
+  "criterion": "TR",
+  "atomic_question": "Does the response barely address the task?",
+  "band": 2,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR2-2",
+  "criterion": "TR",
+  "atomic_question": "Is no position expressed?",
+  "band": 2,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR2-1",
+  "criterion": "LR",
+  "atomic_question": "Is the vocabulary range extremely limited, with essentially no control of word formation and spelling?",
+  "band": 2,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA2-1",
+  "criterion": "GRA",
+  "atomic_question": "Can the writer not use sentence forms except in memorised phrases?",
+  "band": 2,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR1-1",
+  "criterion": "TR",
+  "atomic_question": "Is the answer completely unrelated to the task?",
+  "band": 1,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC1-1",
+  "criterion": "CC",
+  "atomic_question": "Does the script fail to communicate any message?",
+  "band": 1,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "LR1-1",
+  "criterion": "LR",
+  "atomic_question": "Can the writer use only a few isolated words?",
+  "band": 1,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "GRA1-1",
+  "criterion": "GRA",
+  "atomic_question": "Can the writer not use sentence forms at all?",
+  "band": 1,
+  "scope": "essay",
+  "weight": 3,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC2-1A",
+  "criterion": "CC",
+  "atomic_question": "Is there very little overall control of organisational features across the response?",
+  "band": 2,
+  "scope": "essay",
+  "weight": 2,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC2-1B",
+  "criterion": "CC",
+  "atomic_question": "Does this body paragraph show very little control of organisational features?",
+  "band": 2,
+  "scope": "paragraph",
+  "weight": 1,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC3-1A",
+  "criterion": "CC",
+  "atomic_question": "Is there no clear overall progression across the response?",
+  "band": 3,
+  "scope": "essay",
+  "weight": 2,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "CC3-1B",
+  "criterion": "CC",
+  "atomic_question": "Is this body paragraph not organised logically?",
+  "band": 3,
+  "scope": "paragraph",
+  "weight": 1,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR2-3A",
+  "criterion": "TR",
+  "atomic_question": "Are there only one or two ideas across the whole response?",
+  "band": 2,
+  "scope": "essay",
+  "weight": 1,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR2-3B",
+  "criterion": "TR",
+  "atomic_question": "Does this body paragraph show no real development?",
+  "band": 2,
+  "scope": "paragraph",
+  "weight": 1,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR3-3A",
+  "criterion": "TR",
+  "atomic_question": "Are there only a few relevant ideas across the response?",
+  "band": 3,
+  "scope": "essay",
+  "weight": 1,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR3-3B",
+  "criterion": "TR",
+  "atomic_question": "Is this body paragraph largely undeveloped?",
+  "band": 3,
+  "scope": "paragraph",
+  "weight": 1,
+  "signalClassification": "deterministic",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ },
+ {
+  "baseKey": "TR3-3C",
+  "criterion": "TR",
+  "atomic_question": "Is this body paragraph largely irrelevant to the task or stated position?",
+  "band": 3,
+  "scope": "paragraph",
+  "weight": 1,
+  "signalClassification": "hybrid",
+  "scoredAnswers": [
+   "No"
+  ],
+  "notScoredAnswers": [
+   "Yes"
+  ]
+ }
+]

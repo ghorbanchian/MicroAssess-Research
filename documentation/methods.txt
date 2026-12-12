@@ -1,0 +1,23 @@
+MicroAssess | Methods and data dictionary
+
+Data sources
+The four 12-session exports dated April 25, 2026, at 03:25:13, 03:25:37, 03:26:08 and 03:27:25 UTC supply the 48 evaluation records. The Cambridge book and test numbers map each session to the essay identifier in Appendix F. Books 17–20 are the development group. Books 9–16 are the held-out group. The development subset duplicates 16 evaluation records for convenient access. No independent development history can be inferred from that subset.
+
+The exports at 03:03:48, 03:04:04 and 03:04:18 UTC correspond to E32, E07 and E15 respectively. The comparison records retain syntheticCopy, copy ordinal and sourceSession. These entries are excluded from agreement calculations. Copy numbers describe export order by ordinal. They do not establish execution order or independence.
+
+Score fields
+examiner is the overall band in the session metadata. app is the overallBand in the Step 4 response. appendixExaminer and appendixF are the two overall scores transcribed from Appendix F. feedbackBand is the current band in Step 5. scores contains Step 4 criterion bands. TR means Task Response, CC means Coherence and Cohesion, LR means Lexical Resource and GRA means Grammatical Range and Accuracy. The four criterion bands are system outputs. Published analytic examiner scores were unavailable.
+
+The dashboard uses one row per essay. Difference = app minus examiner. Exact matches have zero difference. Within half a band includes exact matches. Mean absolute error averages the magnitudes of differences. Mean signed error averages the differences with their signs. Search narrows the list only. The group buttons control the statistics. E37 is included as stored, although its Step 4 request trace contains only failed attempts. Interpret this result cautiously.
+
+Steps 3, 4 and 5
+The models and times arrays follow extraction, scoring and feedback order. Times are UTC timestamps stored by the application. The response identifier may be an alias such as gemini-pro-latest whose underlying version cannot be established. A null Step 5 model with fallback true indicates fallback feedback. The Step 3 cache flag is specific to that step. partialCopyThrough records the last stage copied when the export identifies a partial clone. Timestamps can reflect different stages of a saved session. In E28 the stored feedback precedes the scoring start.
+
+Item evidence
+items contains aggregatedResults. The separate item-instances file contains results before aggregation. baseKey links to the question bank. instanceKey can identify a paragraph-specific occurrence. value is the recorded answer. The scoredAnswers and notScoredAnswers fields specify its direction. A Yes answer can indicate a fault. source reports how an answer was assigned. Sentence indices in Step 4 follow the stored zero-based scheme. Step 5 evidence references are preserved as received. The item bank is a later export and its wording may differ from the April instrument.
+
+Scoring traces and prompts
+The criterion traces reproduce selected fields in scoreTrace, including evaluated band gates, weights, pass ratios and returned criterion scores. Each trace documents an observed decision. The exports do not supply a complete standalone scoring implementation or establish every overall rounding rule. Prompt excerpts preserve selected instructions for one session, with source texts and variable inputs omitted. The full built-in Step 5 template and backend code are unavailable in this release.
+
+Public release
+These records were extracted by selecting fields from the saved responses. Original source texts and examiner comments are identified by Cambridge IELTS book and test number. The full scoring-history files contain additional user and operational metadata. This archive contains no newly generated repetitions.
